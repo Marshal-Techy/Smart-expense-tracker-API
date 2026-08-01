@@ -1,0 +1,31 @@
+{
+  "name": "smart-expense-tracker",
+  "version": "1.0.0",
+  "description": "REST API for managing personal expenses built using Node.js and Express.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "stop": "kill-port 3000",
+    "restart": "kill-port 3000 && node src/server.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "uuid": "^11.0.5"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "kill-port": "^2.0.1",
+    "supertest": "^7.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "roots": [
+      "<rootDir>/tests"
+    ],
+    "testMatch": [
+      "**/*.test.js"
+    ]
+  }
+}
